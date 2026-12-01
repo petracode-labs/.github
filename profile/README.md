@@ -1,4 +1,5 @@
-# Petracode: Scalable Formal Verification for Object-Oriented Software
+# Petracode
+## Scalable Symbolic Execution for Formal Verification of Object-Oriented Programs
 
 Petracode provides a language-agnostic, scalable formal verification standard for object-oriented programs across mainstream languages (Java, C++, C#, Python, TypeScript, Go and Rust).
 
